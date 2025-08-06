@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Additional Psycaster Genes</name>
+  <author>Selfid628</author>
+  <packageId>selfid628.PsycasterGenes</packageId>
+  <url>https://github.com/Selfid628/Additional-Psycaster-Genes</url>
+  <supportedVersions>
+    <li>1.5</li>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>Adds additional psycaster genes that grant psycast abilities to xenotypes.</description>
+
+  <modDependencies>
+    <li>
+      <packageId>Danzen.VPE.BiotechIntegration</packageId>
+      <displayName>Vanilla Psycast Expanded - Biotech Integration</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3110971925</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  
+  <loadAfter>
+    <li>Danzen.VPE.BiotechIntegration</li>
+    <li>Myf.LightSeeker</li>
+    <li>Myf.Skyrunner</li>
+    <li>Milkwater.WarframePsycasts</li>
+    <li>VPE.Arknights.Sentinel</li>
+  </loadAfter>
+  
+</ModMetaData> 

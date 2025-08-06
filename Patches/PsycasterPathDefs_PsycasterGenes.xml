@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Ars Mythica - Lightseeker -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="LPLS_LightSeeker"]</xpath>
+    <value>
+      <lockedReason>Lightseeker gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_LPLS_LightSeeker</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+
+  <!-- Ars Mythica - Skyrunner -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="LPSR_Skyrunner"]</xpath>
+    <value>
+      <lockedReason>Skyrunner gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_LPSR_Skyrunner</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="AMS_Authority"]</xpath>
+    <value>
+      <lockedReason>Authority gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_AMS_Authority</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+
+  <!-- Warframe Psycasts -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_WF_Ember"]</xpath>
+    <value>
+      <lockedReason>Ember gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_WF_Ember</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_WF_Excalibur"]</xpath>
+    <value>
+      <lockedReason>Excalibur gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_WF_Excalibur</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_WF_Garuda"]</xpath>
+    <value>
+      <lockedReason>Garuda gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_WF_Garuda</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_WF_Loki"]</xpath>
+    <value>
+      <lockedReason>Loki gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_WF_Loki</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_WF_Oberon"]</xpath>
+    <value>
+      <lockedReason>Oberon gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_WF_Oberon</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_WF_Rhino"]</xpath>
+    <value>
+      <lockedReason>Rhino gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_WF_Rhino</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_WF_Vauban"]</xpath>
+    <value>
+      <lockedReason>Vauban gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_WF_Vauban</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+
+  <!-- Arknights Psycasts -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_WisadelSTNL"]</xpath>
+    <value>
+      <lockedReason>Wis'adel gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_WisadelSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_WSTNL"]</xpath>
+    <value>
+      <lockedReason>W gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_WSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_EternaSTNL"]</xpath>
+    <value>
+      <lockedReason>Civilight Eterna gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_EternaSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_GuardmiyaSTNL"]</xpath>
+    <value>
+      <lockedReason>Amiya (Guard) gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_GuardmiyaSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_InesSTNL"]</xpath>
+    <value>
+      <lockedReason>Ines gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_InesSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_MudrockSTNL"]</xpath>
+    <value>
+      <lockedReason>Mudrock gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_MudrockSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_SilenceSTNL"]</xpath>
+    <value>
+      <lockedReason>Silence gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_SilenceSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_ShiningSTNL"]</xpath>
+    <value>
+      <lockedReason>Shining gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_ShiningSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_SaileachSTNL"]</xpath>
+    <value>
+      <lockedReason>Saileach gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_SaileachSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_KaltsitSTNL"]</xpath>
+    <value>
+      <lockedReason>Kal'tsit gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_KaltsitSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_CrownslayerSTNL"]</xpath>
+    <value>
+      <lockedReason>Crownslayer gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_CrownslayerSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_MeteorSTNL"]</xpath>
+    <value>
+      <lockedReason>Meteor gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_MeteorSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="VPE_AscalonSTNL"]</xpath>
+    <value>
+      <lockedReason>Ascalon gene required</lockedReason>
+      <requiredGene>
+        <GeneDef>Gene_VPE_AscalonSTNL</GeneDef>
+      </requiredGene>
+    </value>
+  </Operation>
+</Patch> 

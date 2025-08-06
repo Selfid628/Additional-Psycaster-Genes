@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!-- Ars Mythica - Lightseeker -->
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_LPLS_LightSeeker</defName>
+        <label>Lightseeker</label>
+        <labelShortAdj>Lightseeker</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Lightseeker psycaster path.</description>
+        <iconPath>GeneIcons/Gene_LPLS_LightSeeker</iconPath>
+        <displayOrderInCategory>1001</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+
+    <!-- Ars Mythica - Skyrunner -->
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_LPSR_Skyrunner</defName>
+        <label>Skyrunner</label>
+        <labelShortAdj>Skyrunner</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Skyrunner psycaster path.</description>
+        <iconPath>GeneIcons/Gene_LPSR_Skyrunner</iconPath>
+        <displayOrderInCategory>1002</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_AMS_Authority</defName>
+        <label>Authority</label>
+        <labelShortAdj>Authority</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Authority psycaster path.</description>
+        <iconPath>GeneIcons/Gene_AMS_Authority</iconPath>
+        <displayOrderInCategory>1003</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+
+    <!-- Warframe Psycasts -->
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_WF_Ember</defName>
+        <label>Ember</label>
+        <labelShortAdj>Ember</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Ember psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_WF_Ember</iconPath>
+        <displayOrderInCategory>1004</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_WF_Excalibur</defName>
+        <label>Excalibur</label>
+        <labelShortAdj>Excalibur</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Excalibur psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_WF_Excalibur</iconPath>
+        <displayOrderInCategory>1005</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_WF_Garuda</defName>
+        <label>Garuda</label>
+        <labelShortAdj>Garuda</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Garuda psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_WF_Garuda</iconPath>
+        <displayOrderInCategory>1006</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_WF_Loki</defName>
+        <label>Loki</label>
+        <labelShortAdj>Loki</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Loki psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_WF_Loki</iconPath>
+        <displayOrderInCategory>1007</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_WF_Oberon</defName>
+        <label>Oberon</label>
+        <labelShortAdj>Oberon</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Oberon psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_WF_Oberon</iconPath>
+        <displayOrderInCategory>1008</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_WF_Rhino</defName>
+        <label>Rhino</label>
+        <labelShortAdj>Rhino</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Rhino psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_WF_Rhino</iconPath>
+        <displayOrderInCategory>1009</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_WF_Vauban</defName>
+        <label>Vauban</label>
+        <labelShortAdj>Vauban</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Vauban psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_WF_Vauban</iconPath>
+        <displayOrderInCategory>1010</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+
+    <!-- Arknights Psycasts -->
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_WisadelSTNL</defName>
+        <label>Wis'adel</label>
+        <labelShortAdj>Wis'adel</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Wis'adel psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_WisadelSTNL</iconPath>
+        <displayOrderInCategory>1011</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_WSTNL</defName>
+        <label>W</label>
+        <labelShortAdj>W</labelShortAdj>
+        <description>Carriers of this gene are able to learn the W psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_WSTNL</iconPath>
+        <displayOrderInCategory>1012</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_EternaSTNL</defName>
+        <label>Civilight Eterna</label>
+        <labelShortAdj>Civilight Eterna</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Civilight Eterna psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_EternaSTNL</iconPath>
+        <displayOrderInCategory>1013</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_GuardmiyaSTNL</defName>
+        <label>Amiya (Guard)</label>
+        <labelShortAdj>Guard Amiya</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Amiya (Guard) psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_GuardmiyaSTNL</iconPath>
+        <displayOrderInCategory>1014</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_InesSTNL</defName>
+        <label>Ines</label>
+        <labelShortAdj>Ines</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Ines psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_InesSTNL</iconPath>
+        <displayOrderInCategory>1015</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_MudrockSTNL</defName>
+        <label>Mudrock</label>
+        <labelShortAdj>Mudrock</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Mudrock psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_MudrockSTNL</iconPath>
+        <displayOrderInCategory>1016</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_SilenceSTNL</defName>
+        <label>Silence</label>
+        <labelShortAdj>Silence</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Silence psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_SilenceSTNL</iconPath>
+        <displayOrderInCategory>1017</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_ShiningSTNL</defName>
+        <label>Shining</label>
+        <labelShortAdj>Shining</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Shining psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_ShiningSTNL</iconPath>
+        <displayOrderInCategory>1018</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_SaileachSTNL</defName>
+        <label>Saileach</label>
+        <labelShortAdj>Saileach</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Saileach psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_SaileachSTNL</iconPath>
+        <displayOrderInCategory>1019</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_KaltsitSTNL</defName>
+        <label>Kal'tsit</label>
+        <labelShortAdj>Kal'tsit</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Kal'tsit psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_KaltsitSTNL</iconPath>
+        <displayOrderInCategory>1020</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_CrownslayerSTNL</defName>
+        <label>Crownslayer</label>
+        <labelShortAdj>Crownslayer</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Crownslayer psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_CrownslayerSTNL</iconPath>
+        <displayOrderInCategory>1021</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_MeteorSTNL</defName>
+        <label>Meteor</label>
+        <labelShortAdj>Meteor</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Meteor psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_MeteorSTNL</iconPath>
+        <displayOrderInCategory>1022</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+    <GeneDef ParentName="GenePsycastBase">
+        <defName>Gene_VPE_AscalonSTNL</defName>
+        <label>Ascalon</label>
+        <labelShortAdj>Ascalon</labelShortAdj>
+        <description>Carriers of this gene are able to learn the Ascalon psycaster path.</description>
+        <iconPath>GeneIcons/Gene_VPE_AscalonSTNL</iconPath>
+        <displayOrderInCategory>1023</displayOrderInCategory>
+        <marketValueFactor>3</marketValueFactor>
+    </GeneDef>
+</Defs> 
